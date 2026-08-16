@@ -13,6 +13,6 @@
   },
   "devDependencies": {
     "prisma": "^7.9.1",
-    "tsx": "^4.20.4"
+    "tsx": "^4.23.12"
   }
 }
