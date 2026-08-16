@@ -5,7 +5,7 @@
   "dependencies": {
     "@jajego/interlock": "workspace:*",
     "@jajego/interlock-postgres": "workspace:*",
-    "pg": "^8.16.3"
+    "pg": "^8.23.0"
   },
   "scripts": {
     "build": "tsc -b",
